@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Temporizador simple con JavaScript" />
+    <meta name="author" content="Agustin Matas" />
+    <title>Temporizador simple</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="cajaPrincipal">
+      <h1>Temporizador</h1>
+      <label class="textoEtiqueta" for="tiempoInput">Ingresá el tiempo en segundos:</label>
+      <input id="tiempoInput" type="number" min="1" value="30" />
+
+      <div id="contador" class="contador">00:30</div>
+
+      <div class="botones">
+        <button id="botonIniciar">Iniciar</button>
+        <button id="botonPausar">Pausar</button>
+        <button id="botonReset">Reset</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
